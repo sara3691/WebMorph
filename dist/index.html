@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6945ef">
+<title>WebMorph — Visual website builder</title>
+<link rel="stylesheet" href="editor.css">
+</head><body>
+<header>
+<div class="brand"><svg width="36" height="31" viewBox="0 0 40 32" fill="none"><path fill="#7753fa" d="M0 4h9l6 15L21 4h9L20 29H10z"/><path fill="#4e28ca" d="M14 4h8l6 15 6-15h6L31 29h-8z"/><path d="M14 4h8l4 10-4 10z" fill="#a58aff"/></svg>WebMorph</div>
+<span class="sep"></span><button id="project" data-act="project"></button><span id="saved" title="Saved on this device"></span>
+<div class="switch" id="mode"></div>
+<div id="actions"></div>
+</header>
+<main>
+<aside id="left"></aside>
+<section id="stage">
+<div id="toolbar"></div>
+<div id="scroll"><div id="page"><div id="caption"></div><div id="board"></div></div></div>
+<div id="mobile"></div>
+</section>
+<aside id="right"></aside>
+</main>
+<input type="file" id="picker" hidden accept="image/png,image/jpeg,image/webp">
+<dialog id="modal"></dialog>
+<div role="status" id="toast"></div>
+<script src="ui.js"></script><script src="generator.js"></script><script src="vision.js"></script><script src="ocr.js"></script><script src="app.js"></script><script src="tools.js"></script>
+</body></html>
